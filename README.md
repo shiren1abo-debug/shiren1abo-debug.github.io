@@ -1,1 +1,3 @@
-# shiren1abo-debug.github.io
+# App support pages
+
+Support and privacy pages for published apps.
